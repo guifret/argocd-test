@@ -1,0 +1,7 @@
+apiVersion: argocd-service.vsphere.vmware.com/v1alpha1 
+kind: ArgoCD 
+metadata: 
+  name: argocd-1 
+  namespace: svc-argocd-service-domain-c10 
+spec: 
+  version: 3.0.19+vmware.1-vks.1 
